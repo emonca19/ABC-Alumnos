@@ -1,0 +1,11 @@
+{
+  "name": "abc-alumnos-carreras",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CLI ABC de Alumnos y Carreras en Node.js",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Eliana",
+      "email": "eliana@gmail.com",
+      "careerId": null
+    }
+  ],
+  "careers": [],
+  "lastIds": {
+    "student": 1,
+    "careers": 0
+  }
+}
